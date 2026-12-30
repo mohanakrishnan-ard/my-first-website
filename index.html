@@ -1,62 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A simple personal website." />
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 0 20px;
+        background-color: #2d79dd;
+        color: #34dd12;
+    }
+
+    button {
+        padding: 8px 14px;
+        cursor: pointer;
+    }
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My First Website</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#" aria-label="Home">My Website</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-      </nav>
-    </header>
-
+</head>
+<body>
     <main>
-      <section class="hero">
-        <p class="eyebrow">Hello, I'm learning web development</p>
-        <h1>Ideas become <span>real</span> on the web.</h1>
-        <p class="hero-copy">
-          This is my first website. It is built with HTML, CSS, and a little JavaScript.
-        </p>
-        <a class="button" href="#projects">View my work</a>
-      </section>
-
-      <section id="about" class="section">
-        <p class="eyebrow">About</p>
-        <h2>Building one page at a time.</h2>
-        <p>
-          I am exploring design, layout, and the fundamentals of the web.
-          This page is a small place to practice, experiment, and grow.
-        </p>
-      </section>
-
-      <section id="projects" class="section">
-        <p class="eyebrow">Projects</p>
-        <h2>What I've been making</h2>
-        <div class="project-grid">
-          <article class="project-card">
-            <span>01</span>
-            <h3>Personal Website</h3>
-            <p>A clean introduction to HTML and CSS.</p>
-          </article>
-          <article class="project-card">
-            <span>02</span>
-            <h3>Next Project</h3>
-            <p>Something new will live here soon.</p>
-          </article>
-        </div>
-      </section>
+        <h1>Welcome to My Website</h1>
+        <h2>About Me Joyboy</h2>
+        <p>Hello! I am learning Full Stack Development.</p>
+        <button type="button">Click Me</button>
     </main>
-
-    <footer>
-      <p>Made with curiosity.</p>
-      <button id="theme-toggle" type="button" aria-label="Toggle color theme">Theme</button>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+</body>
 </html>
